@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Proposals</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0d3f2;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 40px;
+    }
+    .proposal {
+        background-color: #c1aec2;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+        overflow: hidden;
+    }
+    .proposal-header {
+        padding: 20px;
+        cursor: pointer;
+        background-color: #cc00ff;
+        color: white;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+    .proposal-header:hover {
+        background-color: #cc00ff;
+    }
+    .proposal-content {
+        padding: 20px;
+        display: none;
+        border-top: 1px solid #ddd;
+    }
+    .proposal-content h3 {
+        margin-top: 0;
+        color: #333;
+    }
+    .proposal-content ul {
+        margin: 10px 0 0 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Project Proposals</h1>
+
+<div class="proposal">
+    <div class="proposal-header">Threadly</div>
+    <div class="proposal-content">
+        <h3>One-liner</h3>
+        <p>A discussion platform where users can post topics, share opinions, and vote on ideas.</p>
+        <h3>Problem & Target Audience</h3>
+        <p>Communities often struggle to organize conversations online, and important discussions get lost. Threadly targets people who want structured, meaningful discussions in a single platform.</p>
+        <h3>Core Features (MVP)</h3>
+        <ul>
+            <li>User login and profile management</li>
+            <li>Create posts and comment threads</li>
+            <li>Upvote/downvote system</li>
+            <li>Categories or tags for posts</li>
+            <li>Admin dashboard to manage posts and users</li>
+            <li>Simple search bar</li>
+            <li>Notification system for new replies</li>
+        </ul>
+    </div>
+</div>
+
+<div class="proposal">
+    <div class="proposal-header">NoteHive</div>
+    <div class="proposal-content">
+        <h3>One-liner</h3>
+        <p>An online note-taking platform that allows users to create, link, and manage personal knowledge efficiently.</p>
+        <h3>Problem & Target Audience</h3>
+        <p>People often struggle to organize personal notes across devices and keep track of ideas. NoteHive targets students, researchers, and professionals who want a lightweight, connected note system online.</p>
+        <h3>Core Features (MVP)</h3>
+        <ul>
+            <li>Create, edit, and delete notes</li>
+            <li>Link notes to each other</li>
+            <li>Tagging and search system</li>
+            <li>Online synchronization for all devices</li>
+            <li>Simple, clean interface</li>
+            <li>Export notes as PDF or text</li>
+            <li>Optional sharing with others</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    const headers = document.querySelectorAll('.proposal-header');
+    headers.forEach(header => {
+        header.addEventListener('click', () => {
+            const content = header.nextElementSibling;
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        });
+    });
+</script>
+
+</body>
+</html>
